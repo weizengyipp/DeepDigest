@@ -1,0 +1,6 @@
+langgraph>=0.0.20
+ebooklib>=0.18
+markitdown>=0.1.0
+python-dotenv>=1.0.0
+loguru>=0.7.0
+zhipuai>=1.0.0

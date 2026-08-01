@@ -1,0 +1,59 @@
+# ========================================
+# DeepDigest .gitignore
+# ========================================
+
+# ---- 敏感配置文件（含 API Key，严禁提交）----
+.env
+.env.local
+.env.*.local
+*.key
+*.pem
+secrets.json
+credentials.json
+
+# 注意：.env.example 是模板文件，需要提交以供参考
+
+# ---- Python 字节码与缓存 ----
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# ---- 虚拟环境 ----
+venv/
+env/
+.venv/
+ENV/
+
+# ---- 运行时数据（每次运行动态生成，不应提交）----
+data/cache/
+data/chroma_db/
+data/*.db
+data/*.sqlite3
+src/data/
+output/
+logs/
+!logs/.gitkeep
+
+# ---- 测试与覆盖率 ----
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+
+# ---- IDE / 编辑器 ----
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# ---- 临时文件 ----
+*.tmp
+*.bak
+*.log
+tmp_*
+_test_*.py
